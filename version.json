@@ -1,1 +1,8 @@
-
+{
+  "versionCode": 2,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/wagehmohammed-create/WegoSound-Updates/releases/download/v2.0/WegoSound-V2.0.apk",
+  "changelog": "• تحسينات عامة في الأداء والاستقرار\n• إضافة نظام التحديث الإجباري بمهلة 60 يوم",
+  "releaseDate": "2026-12-18",
+  "gracePeriodDays": 60
+}
